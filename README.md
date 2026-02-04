@@ -79,7 +79,7 @@ cp .env.example .env
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
-**Note:** The Open Food Facts CSV (`openfoodfacts_nutrition_final_2025-12-10.csv`) is automatically loaded on first API request. It enhances health scoring and provides product-based alternatives.
+**Note:** The Open Food Facts CSV is not in the repo (to keep pushes fast). For full health scoring and alternatives, place `openfoodfacts_nutrition_final_2025-12-10.csv` in `backend/`. The backend loads it on first API request; without it, the app still works with rule-based scoring.
 
 API: [http://localhost:8000](http://localhost:8000). Docs: [http://localhost:8000/docs](http://localhost:8000/docs).
 
