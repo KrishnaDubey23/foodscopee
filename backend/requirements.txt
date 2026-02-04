@@ -1,0 +1,11 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.17
+supabase==2.10.0
+pydantic==2.10.2
+pydantic-settings==2.6.1
+
+# ML stack (optional - use one of these for real model)
+# scikit-learn==1.5.2
+# tensorflow==2.18.0
+# torch==2.5.1
